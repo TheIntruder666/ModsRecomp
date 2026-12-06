@@ -42,9 +42,6 @@ these mods will be only compatible with this decomp.
 
 <img width="300" height="100" alt="355f958c-f2f9-4b0c-8f39-cc77b25c8746" src="https://github.com/user-attachments/assets/102cb06e-1116-4836-b1bf-e693cecfde0b" />
 
--Experience Twilight Princess from a whole new perspective! Play as True Midna, discover her custom outfits, 
- unique weapons, and expressive animations, and embark on your own adventure through Hyrule!
-
 <p>
  <img width="400" height="250" alt="midna show1" 
       src="https://github.com/user-attachments/assets/ee9d80c4-cb04-475d-b0b5-a50736544c00" />
@@ -54,7 +51,8 @@ these mods will be only compatible with this decomp.
  <img width="400" height="250" alt="midna show2" 
       src="https://github.com/user-attachments/assets/67d7312f-ce28-4e21-91ae-c0d440c5ac9d" />
 </p>
-
+- Experience Twilight Princess from a whole new perspective! Play as True Midna, discover her custom outfits, 
+  unique weapons, and expressive animations, and embark on your own adventure through Hyrule!
 
 ## 🐧 Platform Compatibility
 
