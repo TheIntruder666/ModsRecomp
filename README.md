@@ -34,6 +34,9 @@ these mods will be only compatible with this recomp thanks to the VibinToast JFG
 
 - Bring Halo-inspired melee combat to Jet Force Gemini. Close the gap and land a quick strike when an enemy gets too close.
 
+<img width="600" height="256" alt="image" src="https://github.com/user-attachments/assets/12e83b1e-7b34-438e-a58e-e453fb7cb8e8" />
+
+
 ## 🐧 Platform Compatibility
 
 **Steam Deck & Linux — Primary Platforms**
