@@ -36,6 +36,12 @@ these mods will be only compatible with this recomp thanks to the VibinToast JFG
 
 <img width="600" height="256" alt="image" src="https://github.com/user-attachments/assets/12e83b1e-7b34-438e-a58e-e453fb7cb8e8" />
 
+https://github.com/TwilitRealm/dusklight
+
+these mods will be only compatible with this decomp.
+
+<img width="300" height="100" alt="355f958c-f2f9-4b0c-8f39-cc77b25c8746" src="https://github.com/user-attachments/assets/102cb06e-1116-4836-b1bf-e693cecfde0b" />
+
 
 ## 🐧 Platform Compatibility
 
